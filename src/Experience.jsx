@@ -19,17 +19,8 @@ export default function Experience()
             maxDistance={12}
         />
 
-        <directionalLight position={ [ 1, 2, 3 ] } intensity={ 1.5 } />
+        <directionalLight position={ [ 1, 2, 3 ] } intensity={ 3 } />
         <hemisphereLight />
-
-        {/* <mesh 
-            receiveShadow 
-            position-y={ - 1 } 
-            rotation-x={ - Math.PI * 0.5 } 
-            scale={ 6 }>
-            <planeGeometry />
-            <meshStandardMaterial color="#9e9e9e" />
-        </mesh> */}
 
         <Suspense fallback={ <Placeholder /> }>
             <Model

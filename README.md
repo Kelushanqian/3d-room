@@ -1,4 +1,4 @@
-3D 房间展示~
+3D 简单房间建模
 
 ![preview](./preview/image.png)
 
